@@ -1,0 +1,11 @@
+{
+  "org_id": "e06e5e39-587a-407f-a1b0-f9cc9780a362",
+  "repos": [
+    {
+      "repo_key": "github:glqff/repo-e06e5e39-587a-407f-a1b0-f9cc9780a362",
+      "path": "org-context/repos/github/glqff/repo-e06e5e39-587a-407f-a1b0-f9cc9780a362/context.md",
+      "is_org_repo": true,
+      "default_scene": "custom-org-06a0ecca-2132-4b9a-bcf0-9e3cec9537e4"
+    }
+  ]
+}

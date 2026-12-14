@@ -1,0 +1,36 @@
+{
+  "org_id": "e06e5e39-587a-407f-a1b0-f9cc9780a362",
+  "generated_at": "2026-12-14 17:06:02",
+  "files": [
+    {
+      "path": "org-context/architecture.md",
+      "size": 434,
+      "sha256": "70bba640c914ee27eeaff71531e7a23af0d55d47ca4192bb30481a4f7570d9c2",
+      "kind": "org"
+    },
+    {
+      "path": "org-context/profile.md",
+      "size": 549,
+      "sha256": "dbe9423550693a317c395c74ba87891a39c644dd6c194cac973790a16f47ce5b",
+      "kind": "org"
+    },
+    {
+      "path": "org-context/repos/github/glqff/repo-e06e5e39-587a-407f-a1b0-f9cc9780a362/context.md",
+      "size": 920,
+      "sha256": "d4f00ac40a90b95761589f2ec9d3d928c7659ed6343355872cc96325af4e007c",
+      "kind": "repo"
+    },
+    {
+      "path": "org-context/repos/index.json",
+      "size": 362,
+      "sha256": "5155a1c88ee877c4c709950060377478efaa0b2dec3b34fd8dfaecadc23442b0",
+      "kind": "repo"
+    },
+    {
+      "path": "org-context/rules.md",
+      "size": 350,
+      "sha256": "afe7414bbe522e804f0a2e1bcae92535f2f85d545622bccf909de75e65c509f6",
+      "kind": "org"
+    }
+  ]
+}
