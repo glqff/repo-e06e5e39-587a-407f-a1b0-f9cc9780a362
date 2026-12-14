@@ -1,17 +1,23 @@
 {
   "org_id": "e06e5e39-587a-407f-a1b0-f9cc9780a362",
-  "generated_at": "2026-12-14 17:06:02",
+  "generated_at": "2026-12-14 17:06:07",
   "files": [
     {
       "path": "org-context/architecture.md",
-      "size": 434,
-      "sha256": "70bba640c914ee27eeaff71531e7a23af0d55d47ca4192bb30481a4f7570d9c2",
+      "size": 827,
+      "sha256": "fd82249e3da0a8522546103809df8544bbcfc29e25bc6135e63e3bb14a1643fb",
+      "kind": "org"
+    },
+    {
+      "path": "org-context/knowledge/16297-组织概览.md",
+      "size": 816,
+      "sha256": "66aef2c6e123f339ddba68aa46b80b01f572a3e5efb3e17605e5d3b9b757fbb6",
       "kind": "org"
     },
     {
       "path": "org-context/profile.md",
       "size": 549,
-      "sha256": "dbe9423550693a317c395c74ba87891a39c644dd6c194cac973790a16f47ce5b",
+      "sha256": "781305d8ed307a16f834bd7ec6baef28181f0bcb2aefda8413a2d36e153d3b72",
       "kind": "org"
     },
     {
@@ -29,7 +35,7 @@
     {
       "path": "org-context/rules.md",
       "size": 350,
-      "sha256": "afe7414bbe522e804f0a2e1bcae92535f2f85d545622bccf909de75e65c509f6",
+      "sha256": "a74762daa01b6c0f80f2d4dc62e19f5b7f122fb5f4ea418ea1e73146e44660d4",
       "kind": "org"
     }
   ]
