@@ -1,11 +1,11 @@
 {
   "org_id": "e06e5e39-587a-407f-a1b0-f9cc9780a362",
-  "generated_at": "2026-12-14 17:06:07",
+  "generated_at": "2026-12-14 17:06:16",
   "files": [
     {
       "path": "org-context/architecture.md",
       "size": 827,
-      "sha256": "fd82249e3da0a8522546103809df8544bbcfc29e25bc6135e63e3bb14a1643fb",
+      "sha256": "1b13649663f73fd756f0cdddaf7ed22f3832a03db93464e774aa43ce72966b0a",
       "kind": "org"
     },
     {
@@ -17,7 +17,7 @@
     {
       "path": "org-context/profile.md",
       "size": 549,
-      "sha256": "781305d8ed307a16f834bd7ec6baef28181f0bcb2aefda8413a2d36e153d3b72",
+      "sha256": "78000eb6814f434ddd96fd0d856d21ffb9bf8c4b80694722ccee0add2a29052d",
       "kind": "org"
     },
     {
@@ -35,7 +35,7 @@
     {
       "path": "org-context/rules.md",
       "size": 350,
-      "sha256": "a74762daa01b6c0f80f2d4dc62e19f5b7f122fb5f4ea418ea1e73146e44660d4",
+      "sha256": "802a6f751ee1957fa7479064f27cbb4fb15e88980c27f89c54e322cb67df4665",
       "kind": "org"
     }
   ]
